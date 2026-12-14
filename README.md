@@ -15,7 +15,7 @@
   
   The program should display the average marks up to two decimal places and the corresponding grade. 
   
-# Date : 
+# Date : 17-09-2026
 # Aim:
  To build a C program that receives inputs for a student’s marks in three subjects, calculates the average, and determines the grade using nested if-else statements with safe floating-point comparisons.
 # Algorithm:
@@ -55,8 +55,10 @@
   Else, print Grade F.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:<img width="1032" height="793" alt="c 6 1" src="https://github.com/user-attachments/assets/09221506-1d1a-43de-8190-497d4374a809" />
+
+# Output:<img width="572" height="213" alt="c 6" src="https://github.com/user-attachments/assets/68d3a942-8035-406e-9d4a-c2c6d30edae1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -64,7 +66,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-2- Module 2 - FoC
 # Ex.No:7
   Develop a C program to display the multiplication table of a given number (15) up to 10.
-# Date : 
+# Date :  17-09-2026
 # Aim:
  To develop a C program that prints the multiplication table of the number 15 up to 10 using a for loop.
 # Algorithm:
@@ -87,8 +89,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6: 
   Stop
 
-# Program:
-# Output:
+# Program:<img width="740" height="323" alt="c 7" src="https://github.com/user-attachments/assets/d63dc6f8-c9d2-44b6-99c3-fa6551a923d2" />
+
+# Output:<img width="180" height="272" alt="c 7 1" src="https://github.com/user-attachments/assets/fbcbadf8-8772-456d-b353-a2e3ffd18d97" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -96,7 +100,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-2- Module 2 - FoC
 # Ex.No:8
   Develop a C program to check whether a given number is prime or not.
-# Date : 
+# Date :  17-09-2026
 # Aim:
  To develop a C program that determines whether an input number is a prime number using a while loop.
 # Algorithm:
@@ -130,8 +134,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Else, print that the number is not prime.
 ### Step 7:   
   Stop
-# Program:
-# Output:
+# Program:<img width="956" height="631" alt="c 8" src="https://github.com/user-attachments/assets/aa580f6f-81a4-4ed3-97b1-ee9b18204599" />
+
+# Output:<img width="482" height="246" alt="c 8 1" src="https://github.com/user-attachments/assets/cb4114bd-fcf8-4980-a582-7052d11243a1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -147,7 +153,7 @@ Thus, the program was implemented and executed successfully, and the required ou
  4   2  
  54321
  ```
-# Date : 
+# Date :  17-09-2026
 # Aim:
  To build a C program that prints the required numeric pattern for a given value of n using nested loops.
 # Algorithm:
@@ -178,8 +184,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Increase i and repeat Step 6.
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:<img width="576" height="803" alt="c 9" src="https://github.com/user-attachments/assets/005faea4-279a-4e81-8909-ff32780d0d65" />
+
+# Output:<img width="230" height="200" alt="c 9 1" src="https://github.com/user-attachments/assets/b837d5b2-49ab-483d-997d-ba0b44dfae25" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -204,7 +212,7 @@ Thus, the program was implemented and executed successfully, and the required ou
  2  3  4  5  6  7  0  7  6  5  4  3  2
  
  1  2  3  4  5  6  7  0  7  6  5  4  3  2  1
-
+### Date:  17-09-2026
 # Aim: 
   To formulate a C program to print a symmetric numeric pattern in which each row contains an increasing sequence of numbers from the row value up to 7, followed by 0 in the center, and then a decreasing sequence of numbers back to the row value.
 # Algorithm:
@@ -232,6 +240,9 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+### Program: <img width="933" height="578" alt="c 10" src="https://github.com/user-attachments/assets/0095b0b2-827c-4beb-8d36-f60a42895431" />
+### Output: <img width="412" height="291" alt="c 10 1" src="https://github.com/user-attachments/assets/29cc215e-94b7-47d3-a824-56a7944dc07e" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
